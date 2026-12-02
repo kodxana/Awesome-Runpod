@@ -33,10 +33,12 @@
 | [runpodctl]         | Runpod CLI for pod management        | [runpod](https://github.com/runpod)                | ![GitHub stars](https://img.shields.io/github/stars/runpod/runpodctl?style=social) |
 | [runpod-python]     | Python library for Runpod API & SDK  | [runpod](https://github.com/runpod)                | ![GitHub stars](https://img.shields.io/github/stars/runpod/runpod-python?style=social) |
 | [runpodkit]         | Zero-dependency pod control for Python, Bash & CLI; stale-port & double-billing safe | [kcherry497](https://github.com/kcherry497) | ![GitHub stars](https://img.shields.io/github/stars/kcherry497/runpod-kit?style=social) |
+| [runpod-llm-starter] | Desktop console: deploy an Ollama LLM on a GPU pod and chat with it privately over Tailscale (no public port) | [kcherry497](https://github.com/kcherry497) | ![GitHub stars](https://img.shields.io/github/stars/kcherry497/runpod-llm-starter?style=social) |
 
 [runpodctl]: https://github.com/runpod/runpodctl
 [runpod-python]: https://github.com/runpod/runpod-python
 [runpodkit]: https://github.com/kcherry497/runpod-kit
+[runpod-llm-starter]: https://github.com/kcherry497/runpod-llm-starter
 
 ## Templates
 
