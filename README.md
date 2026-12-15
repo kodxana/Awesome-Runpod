@@ -45,12 +45,14 @@
 | [EveryDream2] | General fine tuning for Stable Diffusion | [victorchall] | [![GitHub Repo](https://img.shields.io/badge/Repo-Github-brightgreen?style=flat-square&logo=github)](https://github.com/victorchall/EveryDream2trainer) ![GitHub stars](https://img.shields.io/github/stars/victorchall/EveryDream2trainer?style=social) |
 | [InvokeAI] | A Stable Diffusion Toolkit | [invoke-ai] | [![GitHub Repo](https://img.shields.io/badge/Repo-Github-brightgreen?style=flat-square&logo=github)](https://github.com/invoke-ai/InvokeAI) ![GitHub stars](https://img.shields.io/github/stars/invoke-ai/InvokeAI?style=social) |
 | [KoboldCpp] | A powerful GGUF based backend for Text Generation, Image Generation/Recognition and more. Comes bundled with the flexible KoboldAI Lite WebUI and KoboldAI/OpenAI API support.| [KoboldAI] | [![GitHub Repo](https://img.shields.io/badge/Repo-Github-brightgreen?style=flat-square&logo=github)](https://github.com/lostruins/koboldcpp) ![GitHub stars](https://img.shields.io/github/stars/lostruins/koboldcpp?style=social) |
+| [Qwen4-35B-A3B Uncensored Chat] | Zero-config Pod template: llama.cpp + Open WebUI with Qwen4-35B-A3B Uncensored (Q4_K_M GGUF) on one 48 GB GPU, plus an OpenAI-compatible API | [prilojject] | [![GitHub Repo](https://img.shields.io/badge/Repo-Github-brightgreen?style=flat-square&logo=github)](https://github.com/prilojject/runpod-qwen4-webui-template) ![GitHub stars](https://img.shields.io/github/stars/prilojject/runpod-qwen4-webui-template?style=social) |
 
 [Codecanvas]: https://henk.tech/ccrunpod
 [Codecanvas NPE]: https://henk.tech/ccnperunpod
 [EveryDream2]: https://runpod.io/console/deploy?template=cpl3xoknjz&ref=vfker49t
 [InvokeAI]: https://www.runpod.io/gsc?template=vm19ukkycf
 [KoboldCpp]: https://koboldai.org/runpodcpp
+[Qwen4-35B-A3B Uncensored Chat]: https://console.runpod.io/deploy?template=q8na8ssisb
 
 [victorchall]: https://github.com/victorchall
 [invoke-ai]: https://github.com/invoke-ai
@@ -72,6 +74,7 @@
 | [Kokoro TTS Worker] | Kokoro-82M text-to-speech with an OpenAI-compatible /v1/audio/speech API, 54 voices in 8 languages, weights baked into the image | [prilojject] | [![GitHub Repo](https://img.shields.io/badge/Repo-Github-brightgreen?style=flat-square&logo=github)](https://github.com/prilojject/runpod-kokoro-tts) ![GitHub stars](https://img.shields.io/github/stars/prilojject/runpod-kokoro-tts?style=social) |
 | [LLaMA-Factory Trainer] | Headless LlamaFactory v0.9.5 LoRA/QLoRA fine-tuning (SFT, DPO, ORPO, SimPO, KTO) from a YAML or form fields; returns an adapter | [prilojject] | [![GitHub Repo](https://img.shields.io/badge/Repo-Github-brightgreen?style=flat-square&logo=github)](https://github.com/prilojject/runpod-llama-factory) ![GitHub stars](https://img.shields.io/github/stars/prilojject/runpod-llama-factory?style=social) |
 | [Qwen-VL Batch Captioner] | Batch-caption images for LoRA / diffusion datasets with official Qwen3-VL-4B-Instruct; returns sidecar .txt + captions.json, optional short VQA | [prilojject] | [![GitHub Repo](https://img.shields.io/badge/Repo-Github-brightgreen?style=flat-square&logo=github)](https://github.com/prilojject/runpod-qwen-vl-caption) ![GitHub stars](https://img.shields.io/github/stars/prilojject/runpod-qwen-vl-caption?style=social) |
+| [Qwen4-35B-A3B API] | OpenAI-compatible serverless endpoint for Qwen4-35B-A3B on llama.cpp; official or uncensored GGUF via one setting, 48 GB GPU, ~123-128 tok/s, streaming | [prilojject] | [![GitHub Repo](https://img.shields.io/badge/Repo-Github-brightgreen?style=flat-square&logo=github)](https://github.com/prilojject/runpod-qwen4-api) ![GitHub stars](https://img.shields.io/github/stars/prilojject/runpod-qwen4-api?style=social) |
 | [RVC Voice Conversion Trainer] | Train official RVC (v2, 40 kHz, F0=rmvpe) from a zip of one speaker's audio; returns inference-ready .pth + .index | [prilojject] | [![GitHub Repo](https://img.shields.io/badge/Repo-Github-brightgreen?style=flat-square&logo=github)](https://github.com/prilojject/runpod-rvc-trainer) ![GitHub stars](https://img.shields.io/github/stars/prilojject/runpod-rvc-trainer?style=social) |
 | [RVC Serverless] | Simple RVC Serverless Endpoint for Runpod built upon Mangio-RVC-Fork | [chavinlo] | [![GitHub Repo](https://img.shields.io/badge/Repo-Github-brightgreen?style=flat-square&logo=github)](https://github.com/chavinlo/rvc-runpod) ![GitHub stars](https://img.shields.io/github/stars/chavinlo/rvc-runpod?style=social) |
 | [SeedVR2 Upscale] | Batch upscale and restore videos and photos with official SeedVR2 (one-step); send an image, video, or zip and get same-type files plus results.json | [prilojject] | [![GitHub Repo](https://img.shields.io/badge/Repo-Github-brightgreen?style=flat-square&logo=github)](https://github.com/prilojject/runpod-seedvr2-upscale) ![GitHub stars](https://img.shields.io/github/stars/prilojject/runpod-seedvr2-upscale?style=social) |
@@ -95,6 +98,7 @@
 [Kokoro TTS Worker]: https://github.com/prilojject/runpod-kokoro-tts
 [LLaMA-Factory Trainer]: https://github.com/prilojject/runpod-llama-factory
 [Qwen-VL Batch Captioner]: https://github.com/prilojject/runpod-qwen-vl-caption
+[Qwen4-35B-A3B API]: https://github.com/prilojject/runpod-qwen4-api
 [RVC Voice Conversion Trainer]: https://github.com/prilojject/runpod-rvc-trainer
 [RVC Serverless]: https://github.com/chavinlo/rvc-runpod
 [SeedVR2 Upscale]: https://github.com/prilojject/runpod-seedvr2-upscale
