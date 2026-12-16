@@ -45,17 +45,20 @@
 | [EveryDream2] | General fine tuning for Stable Diffusion | [victorchall] | [![GitHub Repo](https://img.shields.io/badge/Repo-Github-brightgreen?style=flat-square&logo=github)](https://github.com/victorchall/EveryDream2trainer) ![GitHub stars](https://img.shields.io/github/stars/victorchall/EveryDream2trainer?style=social) |
 | [InvokeAI] | A Stable Diffusion Toolkit | [invoke-ai] | [![GitHub Repo](https://img.shields.io/badge/Repo-Github-brightgreen?style=flat-square&logo=github)](https://github.com/invoke-ai/InvokeAI) ![GitHub stars](https://img.shields.io/github/stars/invoke-ai/InvokeAI?style=social) |
 | [KoboldCpp] | A powerful GGUF based backend for Text Generation, Image Generation/Recognition and more. Comes bundled with the flexible KoboldAI Lite WebUI and KoboldAI/OpenAI API support.| [KoboldAI] | [![GitHub Repo](https://img.shields.io/badge/Repo-Github-brightgreen?style=flat-square&logo=github)](https://github.com/lostruins/koboldcpp) ![GitHub stars](https://img.shields.io/github/stars/lostruins/koboldcpp?style=social) |
+| [HearmemanAI ComfyUI templates] | One-click ComfyUI pod templates for Wan 2.2, Qwen Image, MiniMax H3 and LTX 2.5, with bundled workflows and optional model sets. | [HearmemanAI] | [![GitHub Repo](https://img.shields.io/badge/Repo-Github-brightgreen?style=flat-square&logo=github)](https://github.com/Hearmeman24/comfyui-wan) ![GitHub stars](https://img.shields.io/github/stars/Hearmeman24/comfyui-wan?style=social) |
 
 [Codecanvas]: https://henk.tech/ccrunpod
 [Codecanvas NPE]: https://henk.tech/ccnperunpod
 [EveryDream2]: https://runpod.io/console/deploy?template=cpl3xoknjz&ref=vfker49t
 [InvokeAI]: https://www.runpod.io/gsc?template=vm19ukkycf
 [KoboldCpp]: https://koboldai.org/runpodcpp
+[HearmemanAI ComfyUI templates]: https://hearmemanai.com/runpod-templates/
 
 [victorchall]: https://github.com/victorchall
 [invoke-ai]: https://github.com/invoke-ai
 [KoboldAI]: https://koboldai.com
 [Henk717]: https://github.com/henk717
+[HearmemanAI]: https://hearmemanai.com/
 
 ## Serverless Workers
 
